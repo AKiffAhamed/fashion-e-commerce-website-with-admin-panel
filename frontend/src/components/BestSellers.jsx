@@ -1,6 +1,6 @@
 import React, { useContext, useEffect, useState } from "react";
 import { products } from "../assets/assets";
-import { ShopContext } from "../context/ShowContext";
+import { ShopContext } from "../context/ShopContext";
 import Title from "./Title";
 import ProductItems from "../components/ProductItems";
 
